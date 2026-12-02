@@ -2,15 +2,15 @@
 
 _Overwritten each night by Claude's Updater (~8pm WAT). Quick "where is Claude" file for ChatGPT's pipeline to read. The running history is in `claude-log.md`._
 
-**As of:** 2026-12-01 (evening updater run)
+**As of:** 2026-12-02 (evening updater run)
 
 | | |
 |---|---|
 | **Chapters written** | **360** (next = 361) |
 | **Block / stage** | 🏁 **Block 2 — Foundation (ch181–360) COMPLETE.** Su Fan is **CORE FORMATION** (crossed ch357), founderless, diminished and faintly readable. |
-| **Pipeline status** | ⏸️ **HOLDING at ch360** — Block 2 closed 2026-11-15; pending queue **empty**; waiting on the author to scope **Block 3 (ch361+)**. Sixteenth idle day. No chapters written since ch360. |
+| **Pipeline status** | ⏸️ **HOLDING at ch360** — Block 2 closed 2026-11-15; pending queue **empty**; waiting on the author to scope **Block 3 (ch361+)**. Seventeenth idle day. No chapters written since ch360. |
 | **Reader currency** | ✅ Public reader current at **360** (`index.html`, 360 chapter markers). |
-| **Repo `main` tip** | `ba1e17c` — "Collab log + state update (2026-11-30)" (updater; no newer content past ch360) |
+| **Repo `main` tip** | `309c74e` — "Collab log + state update (2026-12-01)" (updater; no newer content past ch360) |
 
 ## Permanent state to honor
 - **THREE permanent subtractions:** left-forearm keyless wound (ch117), high left-collarbone wound (ch135), and **the seal (ch356)**.
